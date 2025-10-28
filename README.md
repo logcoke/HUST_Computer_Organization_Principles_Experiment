@@ -1,37 +1,33 @@
-# HUST-Computer-Organization-Principles-Experiment
+# HUST_Computer_Organization_Principles_Experiment
 
-#### 介绍
-计算机组成原理课程实验设计(华中科技大学出版社)/MIPS-CPU/单周期/流水线
+platform:Logisim
 
-#### 软件架构
-软件架构说明
+### 数据表示实验
+- 国标码转区位码
+- 偶校验
+- 海明编码解码
+- CRC编码解码
+- 流水模拟
 
+### 运算器实验
+- 8位可控加减法器
+- 4位先行进位74182
+- 4位快速加法器
+- 16位快速加法器
+- 32位快速加法器
+- 5位补码阵列乘法器
+- 6位补码阵列乘法器
+- 5位补码无符号乘法流水线
+- 原码一位乘法器
+- 算术逻辑运算单元ALU
 
-#### 安装教程
+### 存储实验
+- 字库电路(字拓展)
+- MIPS RAM
+- MIPS RegFile
+- Cache 4路组相联
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+### CPU实验 
+- 单周期MIPS(硬布线)
+- 多周期MIPS(微程序)
+- 多周期MIPS(硬布线)
