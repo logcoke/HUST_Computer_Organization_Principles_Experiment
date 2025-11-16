@@ -1,6 +1,6 @@
 # HUST_Computer_Organization_Principles_Experiment
 
-此仓库是本人大二做的计算机组成与体系结构的课程实验，希望能够提供一些帮助
+此仓库是本人大二做的计算机组成与体系结构的课程实验，希望能提供一些帮助
 
 实验平台:Logisim
 
